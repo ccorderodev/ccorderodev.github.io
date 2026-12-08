@@ -1,0 +1,88 @@
+:root {
+  color-scheme: dark;
+  --bg: #17130d;
+  --panel: #221b12;
+  --line: #4a3a22;
+  --text: #f1dfbf;
+  --muted: #c9b48f;
+  --amber: #ffb547;
+  font-family:
+    ui-monospace, 'SFMono-Regular', 'Cascadia Mono', 'Roboto Mono', Menlo, Consolas, monospace;
+  font-size: 100%;
+  line-height: 1.6;
+  background: var(--bg);
+  color: var(--text);
+}
+
+body {
+  margin: 0;
+  padding: 2rem 1.25rem 4rem;
+}
+
+main {
+  max-width: 44rem;
+  margin: 0 auto;
+}
+
+header {
+  border-bottom: 1px solid var(--line);
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+}
+
+h1 {
+  color: var(--amber);
+  font-size: 1.75rem;
+  letter-spacing: 0.08em;
+  margin: 0 0 0.25rem;
+}
+
+h2 {
+  color: var(--amber);
+  font-size: 1.15rem;
+  margin: 2.25rem 0 0.5rem;
+}
+
+p,
+li {
+  font-size: 1rem;
+}
+
+.muted {
+  color: var(--muted);
+}
+
+a {
+  color: var(--amber);
+  overflow-wrap: anywhere;
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--amber);
+  outline-offset: 2px;
+}
+
+ul {
+  padding-left: 1.25rem;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 0.5rem;
+  padding: 1rem 1.25rem;
+}
+
+nav.lang {
+  font-size: 0.95rem;
+  margin-top: 0.5rem;
+}
+
+footer {
+  border-top: 1px solid var(--line);
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-top: 3rem;
+  padding-top: 1rem;
+}
